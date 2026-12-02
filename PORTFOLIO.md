@@ -17,3 +17,7 @@ Python, pandas, NumPy, scikit-learn, SQL, regression analysis, model evaluation 
 ## Experience
 
 **Beachside café administrator.** Customer-facing work in a hospitality setting.
+
+## Project highlights
+
+The hotel arrival forecast reduced mean absolute error from 8.36 to 4.48 bookings per hotel-day on 472 held-out hotel-days. The COVID-19 analysis found that a model with 76.97% accuracy identified only 39.76% of hospitalized patients at the stated decision threshold. The FLO analysis examines how listed and original prices relate across 10,000 collected product listings.
