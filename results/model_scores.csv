@@ -1,0 +1,13 @@
+hotel,model,hotel_days,mae,bias,rmse
+Both hotels,Calendar only,472,13.057853,-5.222572,18.162245
+Both hotels,Bookings on hand,472,8.364407,-8.004237,10.813128
+Both hotels,Add late bookings only,472,5.731452,3.190303,7.594131
+Both hotels,Adjusted forecast,472,4.483010,-0.114670,6.315809
+City Hotel,Calendar only,236,16.129752,-9.328575,21.415331
+City Hotel,Bookings on hand,236,7.644068,-7.042373,9.774578
+City Hotel,Add late bookings only,236,6.679019,5.260317,8.561800
+City Hotel,Adjusted forecast,236,4.516019,-0.100928,6.385190
+Resort Hotel,Calendar only,236,9.985953,-1.116569,14.181603
+Resort Hotel,Bookings on hand,236,9.084746,-8.966102,11.760318
+Resort Hotel,Add late bookings only,236,4.783886,1.120289,6.483612
+Resort Hotel,Adjusted forecast,236,4.450001,-0.128412,6.245657

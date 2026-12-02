@@ -1,0 +1,19 @@
+{
+  "raw_rows": 119390,
+  "raw_columns": 32,
+  "exact_repeat_rows_after_first": 31994,
+  "impossible_rows": 0,
+  "usable_rows": 119390,
+  "raw_missing_by_column": {
+    "children": 4,
+    "country": 488,
+    "agent": 16340,
+    "company": 112593
+  },
+  "train_rows": 74843,
+  "test_rows": 39867,
+  "gap_rows": 4680,
+  "training_on_books": 39550,
+  "test_on_books": 20622,
+  "test_hotel_days": 472
+}
